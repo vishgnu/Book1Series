@@ -1,8 +1,9 @@
 # Literature repo — working context for Claude Code
 
 This repo holds **writing projects**, not code. Each work lives in its own
-top-level folder. Everything is plain markdown. There is nothing to build, lint
-or test.
+top-level folder. Everything is plain markdown, apart from one self-contained
+browser tool in `tools/` (see Tools below). There is nothing to build, lint or
+test.
 
 ## Works
 
@@ -13,6 +14,17 @@ or test.
 When working on a piece, read that folder's `CLAUDE.md` first. It holds the
 premise, the craft notes, the guardrails and the open decisions for that work,
 and it takes precedence over this file for anything inside its folder.
+
+## Tools
+
+| Folder | Tool | Notes |
+|---|---|---|
+| `tools/continuity-desk/` | Continuity Desk, a browser story-bible tracker (characters, scenes, story time, plot lines, character changes, secrets, continuity checks) | One HTML file, no build. A work that uses it keeps `storybible.json` in its own folder. The file format and editing rules are in `tools/continuity-desk/README.md` |
+
+The tool is the only code in the repo. If a work has a `storybible.json`,
+read it at the start of a session. When asked to update it after drafting or
+revising, follow the editing rules in the tool's README: keep ids stable and
+anchor each character change to its scene.
 
 ## Adding a new work
 
